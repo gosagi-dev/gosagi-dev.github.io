@@ -47,9 +47,10 @@ h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 12px;font-weight:8
 .xb{max-width:1240px;margin:0 auto 28px;padding:0 max(5vw,16px)}
 .xl{display:flex;align-items:center;gap:16px;padding:16px 20px;border-radius:18px;background:var(--card);border:1px solid var(--line);text-decoration:none;box-shadow:0 6px 18px #0001;transition:transform .25s ease}
 .xl:hover,.xl:focus-visible{transform:translateY(-3px)}.xl:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.xl .ic{flex:none;width:52px;height:52px;border-radius:14px;background:#000;display:grid;place-items:center}
+.xl .ic{flex:none;align-self:flex-start;width:52px;height:52px;border-radius:14px;background:#000;display:grid;place-items:center}
 .xl .ic svg{width:26px;height:26px}
-.xl .tx{flex:1}.xl b{display:block;font-size:18px}.xl small{color:var(--mut);font-size:15px}
+.xl .tx{flex:1}.xl b{display:block;font-size:18px;margin-bottom:2px}.xl small{display:block;color:var(--mut);font-size:15px;max-width:62ch}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.chips i{font-style:normal;font-size:13px;padding:2px 10px;border-radius:999px;background:light-dark(#e6f2ea,#173323);color:light-dark(#0a5a2c,#8fd6a8)}
 .xl .h{direction:ltr;unicode-bidi:isolate}
 @media(max-width:600px){.xl .go{display:none}}
 footer{text-align:center;color:var(--mut);font-size:14px;padding:8px 16px 36px}
@@ -116,7 +117,7 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:8px 16px 36px}
 <section class="xb">
   <a class="xl" href="https://x.com/GreenSpaceMHFC" target="_blank" rel="noopener">
     <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M18.9 2H22l-6.8 7.8L23 22h-6.3l-4.9-6.4L6.2 22H3.1l7.3-8.3L1 2h6.4l4.4 5.9zm-1.1 18h1.7L6.3 3.9H4.5z"/></svg></span>
-    <span class="tx"><b>בוט העדכונים ב-X</b><small>עדכוני פציעות שוטפים של מכבי חיפה · <span class="h">@GreenSpaceMHFC</span></small></span>
+    <span class="tx"><b>ספייס ירוק – הבוט של עדכוני מכבי חיפה</b><small>כל החדשות של הירוקים במקום אחד, ישר לפיד: העברות, פציעות, הרכבים ומה שקורה מאחורי הקלעים. כל עדכון מגיע עם מקור, נכתב בעזרת AI ובהרבה אהבה. <span class="h">@GreenSpaceMHFC</span></small><span class="chips"><i>העברות</i><i>פציעות</i><i>הרכבים</i><i>מאחורי הקלעים</i></span></span>
     <span class="go">לפרופיל <span aria-hidden="true">←</span></span>
   </a>
 </section>
