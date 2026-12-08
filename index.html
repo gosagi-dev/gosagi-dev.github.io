@@ -44,6 +44,14 @@ h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 12px;font-weight:8
 .stub p{margin:0;color:var(--mut);flex:1}
 .go{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;min-height:44px;padding:0 18px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:700}
 .go span{transition:transform .2s}.tk:hover .go span{transform:translateX(-4px)}
+.xb{max-width:1240px;margin:0 auto 28px;padding:0 max(5vw,16px)}
+.xl{display:flex;align-items:center;gap:16px;padding:16px 20px;border-radius:18px;background:var(--card);border:1px solid var(--line);text-decoration:none;box-shadow:0 6px 18px #0001;transition:transform .25s ease}
+.xl:hover,.xl:focus-visible{transform:translateY(-3px)}.xl:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.xl .ic{flex:none;width:52px;height:52px;border-radius:14px;background:#000;display:grid;place-items:center}
+.xl .ic svg{width:26px;height:26px}
+.xl .tx{flex:1}.xl b{display:block;font-size:18px}.xl small{color:var(--mut);font-size:15px}
+.xl .h{direction:ltr;unicode-bidi:isolate}
+@media(max-width:600px){.xl .go{display:none}}
 footer{text-align:center;color:var(--mut);font-size:14px;padding:8px 16px 36px}
 @media(max-width:900px){.tix{grid-template-columns:minmax(0,1fr);max-width:560px}}
 @media(prefers-reduced-motion:reduce){.tk,.go span{transition:none}}
@@ -105,6 +113,14 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:8px 16px 36px}
   </a>
 </main>
 
-<footer>כל אתר נפתח בלשונית חדשה.</footer>
+<section class="xb">
+  <a class="xl" href="https://x.com/GreenSpaceMHFC" target="_blank" rel="noopener">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M18.9 2H22l-6.8 7.8L23 22h-6.3l-4.9-6.4L6.2 22H3.1l7.3-8.3L1 2h6.4l4.4 5.9zm-1.1 18h1.7L6.3 3.9H4.5z"/></svg></span>
+    <span class="tx"><b>בוט העדכונים ב-X</b><small>עדכוני פציעות שוטפים של מכבי חיפה · <span class="h">@GreenSpaceMHFC</span></small></span>
+    <span class="go">לפרופיל <span aria-hidden="true">←</span></span>
+  </a>
+</section>
+
+<footer>כל קישור נפתח בלשונית חדשה.</footer>
 </body>
 </html>
